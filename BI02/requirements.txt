@@ -1,0 +1,14 @@
+selenium
+webdriver-manager
+pyautogui
+pygetwindow
+openpyxl
+reportlab
+python-dotenv
+Pillow
+pymsgbox
+pyperclip
+pyrect
+pyscreeze
+
+#Utilize no terminal: pip install -r requirements.txt 
